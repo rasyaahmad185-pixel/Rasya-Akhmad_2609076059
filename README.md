@@ -35,29 +35,29 @@ Energi per bulan	Kategori
 > 100 kWh	Boros
 
 
-Algoritma
-Mulai.
-Tampilkan menu peralatan (1–5) dan tetapkan TARIF = 1500.
-Baca pilihan.
-Jika pilihan < 1 atau pilihan > 5, cetak "Pilihan tidak valid!" lalu selesai.
-Baca jam (lama pemakaian per hari).
-Jika jam <= 0 atau jam > 24, cetak "Jam pemakaian tidak valid!" lalu selesai.
-Baca hari (jumlah hari pemakaian dalam sebulan).
-Jika hari < 1 atau hari > 31, cetak "Jumlah hari tidak valid!" lalu selesai.
-Tentukan nama dan daya sesuai pilihan:
-1 → AC, 400 W
-2 → Kulkas, 150 W
-3 → Televisi, 100 W
-4 → Kipas Angin, 50 W
-5 → Setrika, 350 W
-Hitung energi = daya × jam × hari / 1000.
-Hitung biaya = energi × TARIF.
-Tentukan kategori:
-Jika energi <= 30, maka "Hemat".
-Jika tidak, dan energi <= 100, maka "Sedang".
-Jika tidak, maka "Boros".
-Cetak laporan: peralatan, daya, pemakaian, energi, tarif, biaya, dan kategori.
-Selesai.
+a. Algoritma
+1. Mulai.
+2. Tampilkan menu peralatan (1–5) dan tetapkan TARIF = 1500.
+3. Baca pilihan.
+4. Jika pilihan < 1 atau pilihan > 5, cetak "Pilihan tidak valid!" lalu selesai.
+5. Baca jam (lama pemakaian per hari).
+6. Jika jam <= 0 atau jam > 24, cetak "Jam pemakaian tidak valid!" lalu selesai.
+7. Baca hari (jumlah hari pemakaian dalam sebulan).
+8. Jika hari < 1 atau hari > 31, cetak "Jumlah hari tidak valid!" lalu selesai.
+9. Tentukan nama dan daya sesuai pilihan:
+10. 1 → AC, 400 W
+11. 2 → Kulkas, 150 W
+12. 3 → Televisi, 100 W
+13. 4 → Kipas Angin, 50 W
+14. 5 → Setrika, 350 W
+15. Hitung energi = daya × jam × hari / 1000.
+16. Hitung biaya = energi × TARIF.
+17. Tentukan kategori:
+18. Jika energi <= 30, maka "Hemat".
+19. Jika tidak, dan energi <= 100, maka "Sedang".
+20. Jika tidak, maka "Boros".
+21. Cetak laporan: peralatan, daya, pemakaian, energi, tarif, biaya, dan kategori.
+22. Selesai.
 
 🔀 Flowchart
 
